@@ -1,18 +1,18 @@
-1. NAHID#
-2. ZIHAN#
-3. NUHEL#
-4. BAHAR#
-5. NAYEEM#
-6. KADER#
-7. ANWAR#
-8. NOMAN#
-9. SHAHINUR#
-10. ARIF#
-11. RAFIQ#
-12. SHOHEL#
-13. JEHED#
+1. NAHID
+2. ZIHAN
+3. NUHEL
+4. BAHAR
+5. NAYEEM
+6. KADER
+7. ANWAR
+8. NOMAN
+9. SHAHINUR
+10. ARIF
+11. RAFIQ
+12. SHOHEL
+13. JEHED
 14. RAHAT
-15. SARWAR#
+15. SARWAR
 
 
 ///////////////////////////////
@@ -30,7 +30,7 @@
 9.September 2026: Arif
 10.October 2026:  RAHAT
 11.November 2026: Jahed
-12.December 2026: 
+12.December 2026: NAYEEM, Rifat
 13.January 2027:  
 14.February 2027: 
 15.March 2027:    
